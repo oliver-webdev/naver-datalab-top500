@@ -1,0 +1,10 @@
+-- 단일 실행
+/opt/anaconda3/envs/datalab/bin/python /Users/jeonsubeen/develop/naver_datalab_top500/src/crawl_top500.py  \
+  --cat1 "패션의류" \
+  --cat2 "여성의류" \
+  --cat3 "티셔츠" \
+  --start_ym 2024-08 \
+  --end_ym 2024-10
+
+-- 배치 실행
+/opt/anaconda3/envs/datalab/bin/python /Users/jeonsubeen/develop/naver_datalab_top500/src/batch_crawl.py
